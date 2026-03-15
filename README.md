@@ -13,7 +13,7 @@
 **<h3 align="left">Connect with me:</h3>** 
 <p align="left"><a href="hemantkushofficial@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://github.com/hemant-kushwaha" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://www.linkedin.com/in/hemant-kushwaha-39505b256" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28" style="margin-right: 4px"></a> <a href="https://twitter.com/HemantKushwaha_" target="_blank"><img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=X&logoColor=white" height="28" style="margin-right: 4px"></a></p>
 
- **<h3 align="left">Hey, I’m a passionate developer, problem solver, and tech enthusiast currently navigating the exciting world of software engineering. As a third-year Computer Science student, I’m constantly pushing boundaries in Java, the MERN stack (MongoDB, Express.js, React.js, Node.js), and Data Structures & Algorithms (DSA) while also exploring Linux fundamentals to level up my technical game.</h3>**
+ **<h3 align="left">Hey, I’m a passionate developer, problem solver, and tech enthusiast currently navigating the exciting world of software engineering. As a final-year Computer Science student, I’m constantly pushing boundaries in Java, the MERN stack (MongoDB, Express.js, React.js, Node.js), and Data Structures & Algorithms (DSA) while also exploring Linux fundamentals to level up my technical game.</h3>**
 
 **<h3 align="left">Rapid Fire</h3>**
 
