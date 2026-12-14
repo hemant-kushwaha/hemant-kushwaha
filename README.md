@@ -32,7 +32,7 @@ JavaScript is where I'm strongest, but I don't see myself as a one-language deve
 
 ## ⚡ Right now
 
-- 💼 Backend intern at **Lifease Solutions**, working on [CricRadio](https://cricradio.com), a live cricket scores platform
+- 💼 AI Engineer Developer intern at **Lifease Solutions**, working on [CricRadio](https://cricradio.com), a live cricket scores platform
 - 🌱 Exploring AI agents, RAG and scalable backend design
 - 💬 Ask me about: **Node.js, NestJS, React, REST APIs, LLM function calling**
 - 😆 Fun fact: being a developer is just Googling my own mistakes in different ways
